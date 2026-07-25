@@ -14,7 +14,7 @@ app.use(cookieParser());
 const mongoose = require("mongoose");
 // mongoose.connect("mongodb://localhost:27017/secrets");
 mongoose.connect(
-  "mongodb+srv://sauravjha4575:SauravJha%4012@cluster0.kzarmlp.mongodb.net/secrets?retryWrites=true&w=majority&appName=Cluster0"
+  "mongodb+srv://sauravkumar60294_db_user:1DTk2XZ3vnpimkY1@secret-pro.ylskpwu.mongodb.net/?appName=Secret-pro"
 );
 
 const trySchema = new mongoose.Schema({
@@ -186,3 +186,8 @@ PORT = 8000
 app.listen(PORT, function () {
   console.log(`📍 Server running at: http://localhost:${PORT}`);
 });
+
+
+
+
+
